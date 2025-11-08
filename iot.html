@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Dustbin Monitoring System</title>
+    <link rel="stylesheet" href="iot.css">
+    <link rel="stylesheet" href="iot.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-trash-alt"></i>
+                    <h1>Smart Dustbin Monitoring System</h1>
+                </div>
+                <div class="user-info">
+                    <img src="https://ui-avatars.com/api/?name=Admin+User&background=0D8ABC&color=fff" alt="Admin User">
+                    <span>Admin User</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon stat-1">
+                    <i class="fas fa-trash"></i>
+                </div>
+                <h3>142</h3>
+                <p>Total Dustbins</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon stat-2">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h3>24</h3>
+                <p>Areas Covered</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon stat-3">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <h3>8</h3>
+                <p>Require Attention</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon stat-4">
+                    <i class="fas fa-truck"></i>
+                </div>
+                <h3>5</h3>
+                <p>Collections Today</p>
+            </div>
+        </div>
+
+        <div class="dashboard">
+            <div class="card">
+                <div class="card-header">
+                    <h2>Current Status</h2>
+                    <i class="fas fa-info-circle"></i>
+                </div>
+                <div class="status-indicator">
+                    <div class="status-dot status-empty"></div>
+                    <span>Empty (20%)</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill progress-empty"></div>
+                </div>
+                <div class="status-indicator">
+                    <div class="status-dot status-half"></div>
+                    <span>Half Full (60%)</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill progress-half"></div>
+                </div>
+                <div class="status-indicator">
+                    <div class="status-dot status-full"></div>
+                    <span>Full (95%)</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill progress-full"></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2>Location Overview</h2>
+                    <i class="fas fa-map-marked-alt"></i>
+                </div>
+                <div class="map-container">
+                    <i class="fas fa-map fa-3x"></i>
+                    <span style="margin-left: 10px;">Interactive Map View</span>
+                </div>
+                <p>Showing 142 dustbins across 24 locations</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <h2>Dustbin List</h2>
+                <i class="fas fa-list"></i>
+            </div>
+            <div class="dustbin-list">
+                <div class="dustbin-item">
+                    <div class="dustbin-info">
+                        <div class="dustbin-icon">
+                            <i class="fas fa-trash"></i>
+                        </div>
+                        <div class="dustbin-details">
+                            <h3>DB-001 - Central Park</h3>
+                            <p>Last updated: 2 hours ago | GPS: 40.7829° N, 73.9654° W</p>
+                        </div>
+                    </div>
+                    <div class="alert-badge">FULL</div>
+                </div>
+                <div class="dustbin-item">
+                    <div class="dustbin-info">
+                        <div class="dustbin-icon">
+                            <i class="fas fa-trash"></i>
+                        </div>
+                        <div class="dustbin-details">
+                            <h3>DB-042 - Market Street</h3>
+                            <p>Last updated: 30 minutes ago | GPS: 40.7589° N, 73.9851° W</p>
+                        </div>
+                    </div>
+                    <div class="status-dot status-half"></div>
+                </div>
+                <div class="dustbin-item">
+                    <div class="dustbin-info">
+                        <div class="dustbin-icon">
+                            <i class="fas fa-trash"></i>
+                        </div>
+                        <div class="dustbin-details">
+                            <h3>DB-087 - Riverside</h3>
+                            <p>Last updated: 5 minutes ago | GPS: 40.7505° N, 74.0000° W</p>
+                        </div>
+                    </div>
+                    <div class="status-dot status-empty"></div>
+                </div>
+                <div class="dustbin-item">
+                    <div class="dustbin-info">
+                        <div class="dustbin-icon">
+                            <i class="fas fa-trash"></i>
+                        </div>
+                        <div class="dustbin-details">
+                            <h3>DB-112 - City Mall</h3>
+                            <p>Last updated: 1 hour ago | GPS: 40.7549° N, 73.9840° W</p>
+                        </div>
+                    </div>
+                    <div class="alert-badge">FULL</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="alert-container">
+            <div class="card-header">
+                <h2>Recent Alerts</h2>
+                <i class="fas fa-bell"></i>
+            </div>
+            <div class="alert-item">
+                <div class="alert-icon alert-danger">
+                    <i class="fas fa-exclamation"></i>
+                </div>
+                <div class="alert-content">
+                    <h4>Dustbin DB-001 is full</h4>
+                    <p>Central Park dustbin has reached 95% capacity</p>
+                </div>
+                <div class="alert-time">10:24 AM</div>
+            </div>
+            <div class="alert-item">
+                <div class="alert-icon alert-warning">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <div class="alert-content">
+                    <h4>Maintenance required</h4>
+                    <p>Dustbin DB-056 lid sensor malfunction</p>
+                </div>
+                <div class="alert-time">09:45 AM</div>
+            </div>
+            <div class="alert-item">
+                <div class="alert-icon alert-info">
+                    <i class="fas fa-info"></i>
+                </div>
+                <div class="alert-content">
+                    <h4>Collection completed</h4>
+                    <p>Route A collection completed successfully</p>
+                </div>
+                <div class="alert-time">Yesterday</div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Smart Dustbin Monitoring System &copy; 2023 | GPS & GSM Enabled</p>
+        </footer>
+    </div>
+
+
+</body>
+</html>
